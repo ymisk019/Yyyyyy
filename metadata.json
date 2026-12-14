@@ -1,0 +1,6 @@
+{
+  "name": "TabDeck",
+  "description": "Lightweight customizable Android tablet launcher built with Jetpack Compose.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
